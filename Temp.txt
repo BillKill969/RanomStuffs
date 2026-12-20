@@ -24,4 +24,13 @@
 }
 
 
-https://v2.jitoo.site:2096/68774hfdqdgfoj6v/ovxy7fqwzvccilwi
+vless://621b0c56-80f8-4f28-885d-d59e411dc888@flymna.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=gwa.mysportify.site&path=%2Fczgolive&security=tls&sni=gwa.mysportify.site&type=ws#ForGw-Tg@musay87
+vless://621b0c56-80f8-4f28-885d-d59e411dc888@www.wavemoney.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=gwa.mysportify.site&path=%2Fczgolive&security=tls&sni=gwa.mysportify.site&type=ws#ForGw-Tg@musay87
+vless://39c7a2a7-8952-4b7d-bb65-060d10329596@www.ceir.gov.mm:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=gwa.mptnet.site&path=%2Flivegocz&security=tls&sni=gwa.mptnet.site&type=ws#ForGW-Tg-@musay87
+vless://39c7a2a7-8952-4b7d-bb65-060d10329596@neobux.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=gwa.mptnet.site&path=%2Flivegocz&security=tls&sni=gwa.mptnet.site&type=ws#ForGW-Tg-@musay87
+vless://f8d2837f-daff-478a-b650-865b244dae86@www.cbm.gov.mm:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=gwa.mmgaming.website&path=%2Flivegocz&security=tls&sni=gwa.mmgaming.website&type=ws#ForGw-Tg@musay87
+vless://f8d2837f-daff-478a-b650-865b244dae86@www.kyauksetu.edu.mm:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=gwa.mmgaming.website&path=%2Flivegocz&security=tls&sni=gwa.mmgaming.website&type=ws#ForGw-Tg@musay87
+vless://2c494899-7272-4e5e-b3c4-5574773c115a@www.udemy.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=gwa.onlygw.site&path=%2Flivegocz&security=tls&sni=gwa.onlygw.site&type=ws#ForGW-Tg-%40musay87
+vless://2c494899-7272-4e5e-b3c4-5574773c115a@www.customs.gov.mm:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=gwa.onlygw.site&path=%2Flivegocz&security=tls&sni=gwa.onlygw.site&type=ws#ForGW-Tg-%40musay87
+vless://055fd0ff-b771-4089-b456-359e66ed25f3@socialblade.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=gwa.gwonly.site&path=%2Fgolivecz&security=tls&sni=gwa.gwonly.site&type=ws#ForGw-Tg-%40musay87
+vless://055fd0ff-b771-4089-b456-359e66ed25f3@techylist.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=gwa.gwonly.site&path=%2Fgolivecz&security=tls&sni=gwa.gwonly.site&type=ws#ForGw-Tg-%40musay87
